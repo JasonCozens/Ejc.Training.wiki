@@ -1,1 +1,5 @@
-Welcome to the Ejc.Training wiki!
+# CommadnLets
+
+```powershell
+Get-Help
+```
