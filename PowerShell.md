@@ -16,5 +16,8 @@ WSManStackVersion              3.0
 PSRemotingProtocolVersion      2.3
 SerializationVersion           1.1.0.1
 
-
+```
+## List the Environment Variables
+```powershell
+Get-ChildItem Env:
 ```
