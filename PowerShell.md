@@ -21,3 +21,9 @@ SerializationVersion           1.1.0.1
 ```powershell
 Get-ChildItem Env:
 ```
+
+### Useful Environemnt Variables
+
+```powershell
+$env:PSModulePath
+```
